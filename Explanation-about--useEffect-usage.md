@@ -55,3 +55,10 @@ export default function WeatherForecast({newCity}) {
     return null;
   }
 }
+---------------------------
+import React, { useState, useEffect } from "react";
+...
+useEffect(()=>{
+    setLoaded(false)
+  },[props.coordinates])
+----------------------------------
